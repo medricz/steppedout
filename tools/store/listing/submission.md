@@ -20,9 +20,9 @@ in `en.md`. The package is the `.msixupload` that `tools/store/build.ps1` makes.
   every Desktop Bridge and Win32 product as having access to personal information, and runFullTrust
   makes this package one, so a privacy policy URL is always required. The privacy section it points
   to says what is true: SteppedOut makes no network connections and collects or sends nothing.
-- Privacy policy URL: https://github.com/medric-z/steppedout#privacy
-- Website: https://github.com/medric-z/steppedout
-- Support contact info: https://github.com/medric-z/steppedout/issues
+- Privacy policy URL: https://github.com/medricz/steppedout#privacy
+- Website: https://github.com/medricz/steppedout
+- Support contact info: https://github.com/medricz/steppedout/issues
 - Display mode, game settings, system requirements: leave empty.
 - Product declarations: leave as they are.
 
@@ -72,7 +72,7 @@ The PC locks after the chosen time without mouse or keyboard input. Music or vid
 To see the countdown without locking the PC, open the settings and click "Try it" next to "Warn me before it locks".
 "Lock now" in the menu and the button in the settings lock the session right away, the same as Win+L. A keyboard shortcut, Ctrl+Alt+L or another, does the same once it is turned on in the welcome window or on the Extras tab; it is off by default.
 "Start with Windows" uses the package's startup task and can be turned off in the settings or in Windows Settings, Apps, Startup.
-The source code is public: https://github.com/medric-z/steppedout
+The source code is public: https://github.com/medricz/steppedout
 
 ### Publishing hold
 

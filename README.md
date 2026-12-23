@@ -2,7 +2,7 @@
 
 <img src="docs/logo.png" alt="SteppedOut" width="80" align="right">
 
-[![build](https://github.com/medric-z/steppedout/actions/workflows/build.yml/badge.svg)](https://github.com/medric-z/steppedout/actions/workflows/build.yml)
+[![build](https://github.com/medricz/steppedout/actions/workflows/build.yml/badge.svg)](https://github.com/medricz/steppedout/actions/workflows/build.yml)
 
 **SteppedOut runs a routine when you get up from your PC, and another when you sit back down.**
 
@@ -17,7 +17,7 @@ A countdown in the corner comes first, so a short pause never sets anything off.
 anything else you left running carry on. Everything stays on your PC: no account, nothing sent
 anywhere.
 
-**[Download it for Windows 10 and 11](https://github.com/medric-z/steppedout/releases/latest)**: one
+**[Download it for Windows 10 and 11](https://github.com/medricz/steppedout/releases/latest)**: one
 file, nothing to install, no administrator rights.
 
 <picture>
@@ -47,7 +47,7 @@ file, nothing to install, no administrator rights.
 ## Get started
 
 1. Download `SteppedOut-win-x64.exe` from the
-   [latest release](https://github.com/medric-z/steppedout/releases/latest). Take
+   [latest release](https://github.com/medricz/steppedout/releases/latest). Take
    `SteppedOut-win-arm64.exe` instead only if Settings, System, About says "ARM-based processor".
    Put the file in any folder.
 2. Open it from File Explorer rather than from the browser's list of downloads, since Close apps
@@ -84,7 +84,7 @@ been tested on an ARM PC yet.
 ### Install or update from PowerShell
 
 ```
-irm https://raw.githubusercontent.com/medric-z/steppedout/main/tools/install.ps1 | iex
+irm https://raw.githubusercontent.com/medricz/steppedout/main/tools/install.ps1 | iex
 ```
 
 This runs [install.ps1](tools/install.ps1), which is short enough to read first. It downloads the latest
@@ -111,7 +111,7 @@ it off there if you would rather start SteppedOut yourself.
 
 To go back to the old version, quit SteppedOut, copy `config.json.before-1.0` over `config.json`,
 then start the old version. Version 0.1.0 is on its
-[release page](https://github.com/medric-z/steppedout/releases/tag/v0.1.0). Starting 1.0 again
+[release page](https://github.com/medricz/steppedout/releases/tag/v0.1.0). Starting 1.0 again
 later starts fresh again. The section [Files from before 1.0](docs/advanced.md#files-from-before-10) has the details.
 
 ## Using it
@@ -243,7 +243,7 @@ with Windows is the package's startup task instead of a registry value, which Se
 Startup also shows.
 
 To ask a question about privacy, or to report a mistake on this page, open an issue at
-[github.com/medric-z/steppedout/issues](https://github.com/medric-z/steppedout/issues). If this
+[github.com/medricz/steppedout/issues](https://github.com/medricz/steppedout/issues). If this
 policy changes, the change is made in this section, the file's history on GitHub shows what changed
 and when, and the release notes of the version it comes with say that it changed.
 
@@ -258,7 +258,8 @@ and when, and the release notes of the version it comes with say that it changed
 ## Checking the download
 
 Every release is built by `.github/workflows/release.yml` and carries a build provenance
-attestation. With the [GitHub CLI](https://cli.github.com/):
+attestation. Releases up to 1.0.0 were built when this account was named `medric-z`, so they only verify
+with that name. With the [GitHub CLI](https://cli.github.com/):
 
 ```
 gh attestation verify SteppedOut-win-x64.exe --repo medric-z/steppedout
@@ -299,8 +300,8 @@ for free open-source code signing; if it is granted, every release will carry th
 signing provided by [SignPath.io](https://signpath.io), certificate by
 [SignPath Foundation](https://signpath.org)".
 
-- Committers and reviewers: [medric-z](https://github.com/medric-z)
-- Approvers: [medric-z](https://github.com/medric-z)
+- Committers and reviewers: [medricz](https://github.com/medricz)
+- Approvers: [medricz](https://github.com/medricz)
 
 Privacy: this program will not transfer any information to other networked systems unless
 specifically requested by the user or the person installing or operating it.

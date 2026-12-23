@@ -1,12 +1,12 @@
 # Installs SteppedOut: downloads the latest release into %LOCALAPPDATA%\SteppedOut and starts it.
-# Read it before running it: https://github.com/medric-z/steppedout/blob/main/tools/install.ps1
+# Read it before running it: https://github.com/medricz/steppedout/blob/main/tools/install.ps1
 $ErrorActionPreference = 'Stop'
 # Windows PowerShell 5.1 redraws the progress bar so often that it slows the download many times over.
 $ProgressPreference = 'SilentlyContinue'
 
 $arch = if ($env:PROCESSOR_ARCHITECTURE -eq 'ARM64') { 'arm64' } else { 'x64' }
 $name = "SteppedOut-win-$arch.exe"
-$release = 'https://github.com/medric-z/steppedout/releases/latest/download'
+$release = 'https://github.com/medricz/steppedout/releases/latest/download'
 $dir = Join-Path $env:LOCALAPPDATA 'SteppedOut'
 $exe = Join-Path $dir 'SteppedOut.exe'
 $download = "$exe.download"

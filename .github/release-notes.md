@@ -1,8 +1,8 @@
-SteppedOut locks your PC when you walk away from it, the same lock you get by pressing Win+L. It waits until you have really gone: by default music or video, a call or an app in full screen keeps it unlocked, each can be set to add time instead, and a countdown in the corner gives you time to cancel first. Locking is not sleep, so downloads and anything else you left running carry on, unless you choose to have it sleep after the lock. It collects nothing and makes no network connections ([Privacy](https://github.com/medric-z/steppedout#privacy)).
+SteppedOut locks your PC when you walk away from it, the same lock you get by pressing Win+L. It waits until you have really gone: by default music or video, a call or an app in full screen keeps it unlocked, each can be set to add time instead, and a countdown in the corner gives you time to cancel first. Locking is not sleep, so downloads and anything else you left running carry on, unless you choose to have it sleep after the lock. It collects nothing and makes no network connections ([Privacy](https://github.com/medricz/steppedout#privacy)).
 
 **Which file:** `SteppedOut-win-x64.exe` for almost every PC. Take `SteppedOut-win-arm64.exe` only if Settings, System, About says "ARM-based processor". It is one file for Windows 10 and 11, with nothing else to install and no administrator rights.
 
-**If Windows warns you:** the file is not code-signed yet, so Windows may say "Windows protected your PC". Click More info, then Run anyway. The [README](https://github.com/medric-z/steppedout#if-windows-warns-you) explains each warning.
+**If Windows warns you:** the file is not code-signed yet, so Windows may say "Windows protected your PC". Click More info, then Run anyway. The [README](https://github.com/medricz/steppedout#if-windows-warns-you) explains each warning.
 
 ### Upgrading from 0.1.0
 
@@ -13,7 +13,7 @@ What changes in how it behaves:
 - **The countdown now ends at the lock time.** It sits inside the lock time instead of coming after it. With the default 15 minutes and a 15-second warning, the countdown starts after 14 minutes 45 seconds without use and the PC locks after 15 minutes, where 0.1.0 locked after 15 minutes 15 seconds. The note reads "Locking in 15 sec · move the mouse or press a key to cancel", and either one cancels it.
 - **Waking from sleep starts the lock time over.** After the PC wakes from sleep or hibernation, the lock time starts over from zero and the next countdown starts a warning's length before it, and a countdown that was running when it went to sleep ends without locking. A sleep from ordinary use is not time away. A PC that was already locked when it went to sleep stays locked, and the sleep counts as time away; a lock Windows makes as the PC goes to sleep counts as a lock, with its time away counted from the wake, and runs no away actions.
 
-**Going back to 0.1.0:** get it from its [release page](https://github.com/medric-z/steppedout/releases/tag/v0.1.0). Quit SteppedOut from its menu, copy `config.json.before-1.0` over `config.json`, then start 0.1.0. Without that copy, 0.1.0 reading the new file falls back to its defaults for the old settings, and if it saves, it drops every new one. Starting 1.0 again later starts fresh again.
+**Going back to 0.1.0:** get it from its [release page](https://github.com/medricz/steppedout/releases/tag/v0.1.0). Quit SteppedOut from its menu, copy `config.json.before-1.0` over `config.json`, then start 0.1.0. Without that copy, 0.1.0 reading the new file falls back to its defaults for the old settings, and if it saves, it drops every new one. Starting 1.0 again later starts fresh again.
 
 ### New since 0.1.0
 
@@ -44,4 +44,4 @@ What changes in how it behaves:
 
 Each file's SHA-256 is in `SHA256SUMS.txt`. To check that a file was built by this repository's GitHub Actions, and see the workflow and tag it was built from: `gh attestation verify SteppedOut-win-x64.exe --repo medric-z/steppedout`
 
-[Code signing policy](https://github.com/medric-z/steppedout#code-signing-policy)
+[Code signing policy](https://github.com/medricz/steppedout#code-signing-policy)
